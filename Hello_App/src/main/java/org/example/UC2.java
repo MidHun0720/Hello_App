@@ -1,13 +1,12 @@
-package org.example;
+
 
 public class UC2 {
-    public static void main(String[] args) {
-        if (args.length > 0) {
+   public static void main(String[] args) {
+        try {
             String name = args[0];
             System.out.println("Hello, " + name + "!");
-        } else {
-            System.out.println("Please provide a name as a command-line argument.");
+        } catch (ArrayIndexOutOfBoundsException e) {
+            System.out.println("Hello! Please provide a name.");
         }
     }
-}
 }
